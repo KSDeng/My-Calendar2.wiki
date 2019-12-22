@@ -42,3 +42,17 @@ Thanks to [Prof. Chun Cao](https://ccao.cc/en/) for his guidance and help, and w
 * 事件通知(Local Notification)的设置、通知时间的自定义
 * 添加邀请对象
 * 基于CoreData的持久化
+
+# 部分功能展示 Display of some features
+
+**You can also download *README.pdf to see the effects.***
+
+![](https://github.com/KSDeng/My-Calendar2/blob/master/pic/initUI.JPG?raw=true)
+
+![](https://github.com/KSDeng/My-Calendar2/blob/master/pic/addTask.JPG?raw=true)
+
+![](https://github.com/KSDeng/My-Calendar2/blob/master/pic/map.JPG?raw=true)
+
+![](https://github.com/KSDeng/My-Calendar2/blob/master/pic/customizeNotification.JPG?raw=true)
+
+![](https://github.com/KSDeng/My-Calendar2/blob/master/pic/noti_present.JPG?raw=true)
